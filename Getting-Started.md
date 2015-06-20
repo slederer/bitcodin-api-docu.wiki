@@ -21,6 +21,7 @@ Body
     `"type": "url",`
     `"url": "http://www.example.com/yourfolder/yourmovie.mp4"`
 `}`
+
 Also secure communication using HTTPs is possible.
 
 For Javascript usage, bitcodin supports cross-origin resource sharing (CORS), so that users can use these headers in conjunction with XMLHttpRequest.

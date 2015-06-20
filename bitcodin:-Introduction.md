@@ -12,11 +12,11 @@ Due to this performance benefits, bitcodin enables content providers to bring th
 
 ![bitcodin system overview](https://raw.githubusercontent.com/slederer/bitcodin-api-docu/master/Architecture.png)
 
-bitcodin can transcode video assets from a variarity of input locations (e.g. HTTP or FTP servers, sloud storages, etc.) into single or multiple output qualities (representations/renditions), which are used for adaptive streaming formats such as MPEG-DASH or HLS. The transcoded video files can be transfered to, e.g., distribution servers using FTP or cloud storages such as Amazon S3 or Google Compute Storage.
+bitcodin can transcode video assets from a variety of input locations (e.g. HTTP or FTP servers, sloud storages, etc.) into single or multiple output qualities (representations/renditions), which are used for adaptive streaming formats such as MPEG-DASH or HLS. The transcoded video files can be transferred to, e.g., distribution servers using FTP or cloud storages such as Amazon S3 or Google Compute Storage.
 
 Using bitcodin, the user only pays the amount transcoded video, i.e. the output generated. The size of the input video, transfers and downloads are not charged, the only thing users have to pay are the transcoded output gigabyte. 
 
-bitcodin users have also the choise to store their transcoded videos in the bitcodin storage, and stream them via the bitcodin streaming CDN. 
+bitcodin users have also the choice to store their transcoded videos in the bitcodin storage, and stream them via the bitcodin streaming CDN. 
 
 # Transcode Video
 

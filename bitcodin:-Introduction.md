@@ -24,6 +24,12 @@ The transcoding workflow within bitcodin consists of an  **Input** video, which 
 
 ## Inputs
 
+Inputs represent videos of the user, which can be retrieved from an input location such as an FTP server, an HTTP Web server or a cloud storage such as Amazon S3 or Google Compute Storage. 
+
+Once an Input is created in the bitcodin system - either in the Web portal, or using the API - the video file is analyzed to get information on the number and details of audio and video tracks. Furthermore, bitcodin generates a preview picture (thumbnail) of the content, which can be used to check the content or as thumbnails for video players.  
+
+![bitcodin Input Details](https://raw.githubusercontent.com/slederer/bitcodin-api-docu/master/inputs.PNG)
+
 ## Encoding Profiles
 
 ## Jobs

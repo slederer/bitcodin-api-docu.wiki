@@ -6,6 +6,8 @@ bitcodin also provides a wide range of API clients for the most common programmi
 
 ## Request Format
 
+Requests to the bitcodin API have to be send to the following endpoint: http://api.bitcodin.com
+
 GET requests have their parameter in the URL. For POST and PUT requests, the request body must be JSON, with the Content-Type header set to `application/json`.
 
 Authentication is done via HTTP headers. The `bitcodin-api-key` header authenticates the endpoint, you just have to use your bitcodin API key. You can find your API key in the bitcodin portal at http://portal.bitcodin.com in your account settings as shown in the figure: 

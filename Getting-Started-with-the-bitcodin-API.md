@@ -57,7 +57,7 @@ Body
 {
     "inputId": 3,
     "filename": "yourmovie.mp4",
-"createdAt": {
+    "createdAt": {
         "date": "11.03.2015 16:41:00",
         "timezone": {
             "timezone_type": 3,

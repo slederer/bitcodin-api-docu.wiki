@@ -8,12 +8,14 @@ bitcodin is a cloud-based transcoding service which helps you to transcode your 
 
 ## How does it work? 
 
-
 ![bitcodin system overview](https://raw.githubusercontent.com/slederer/bitcodin-api-docu/master/Architecture.png)
+
+bitcodin can transcode video assets from a variarity of input locations (e.g. HTTP or FTP servers, sloud storages, etc.) into single or multiple output qualities (representations/renditions), which are used for adaptive streaming formats such as MPEG-DASH or HLS. The transcoded video files can be transfered to, e.g., distribution servers, using differnt methods such as download, FTP, or put cloud storages. Inputs, transfers and downloads are not charged, the only thing users have to pay are the transcoded output gigabyte. 
+
 
 # Transcode Video
 
-The transcoding workflow within bitcodin consists of an  **Input** video, which describes the location and detail of the input file. This Input is transcoded using an **Job**, which specifies the transcoding settings such as the used **Encoding Profile ** (e.g. number of representations/renditions, bitrate, resolution, etc.) or the streaming format (e.g. HLS or MPEG-DASH). Once the transcoding is finished, users can **Transfer** their transcoded content to **Outputs** such as an FTP server or a cloud storage such as Amazon S3 or Google Compute Storage. 
+The transcoding workflow within bitcodin consists of an  **Input** video, which describes the location and detail of the input file. This Input is transcoded using an **Job**, which specifies the transcoding settings such as the used **Encoding Profile** (e.g. number of representations/renditions, bitrate, resolution, etc.) or the streaming format (e.g. HLS or MPEG-DASH). Once the transcoding is finished, users can **Transfer** their transcoded content to **Outputs** such as an FTP server or a cloud storage such as Amazon S3 or Google Compute Storage. 
 
 ## Inputs
 

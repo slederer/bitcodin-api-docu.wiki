@@ -4,7 +4,9 @@ Welcome to the bitcodin cloud-transcoding service!
 
 ## What's bitcodin?
 
-bitcodin is a cloud-based transcoding service which helps you to transcode your video assets very, very fast to adaptive bitrate streaming formats such as MPEG-DASH or HLS. This transcoding process can be done multiple times faster than real-time, with instant playback even during the transcoding and just seconds after you start the transcoding. bitcodin is also highly scalable, so you can transcode massive amounts of files in a very short period of time, e.g., thousands of video assets in a couple of hours. Due to this performance benefits, bitcodin enables content providers to bring their content online as fast as possible and basically without delay. And you now, time is money and content is king!
+bitcodin is a cloud-based transcoding service which enables to transcode your video assets extremely fast to adaptive bitrate streaming formats such as MPEG-DASH or HLS for any type of device (Web, mobile, SmartTV, etc.). This transcoding process can be done multiple times faster than real-time - e.g. transcode one hour of video in less than a minute - with instant playback even during the transcoding and just seconds after the start the transcoding. bitcodin is also highly scalable, so one can transcode massive amounts of videos in a short period of time, e.g., transcode thousands of video assets in a couple of hours. 
+
+Due to this performance benefits, bitcodin enables content providers to bring their content online as fast as possible and basically without delay. And you now, time is money and content is king!
 
 ## How does it work? 
 

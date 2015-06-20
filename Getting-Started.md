@@ -48,7 +48,7 @@ Body
 
 Once this request is send, bitcodin will add this input video to your account, and you can also see it in the web interface at http://portal.bitcodin.com. bitcodin will respond to the API request with the details on the newly created input, e.g.:
 
-Headers
+Header
 ```HTTP
 Content-Type: application/json
 ```

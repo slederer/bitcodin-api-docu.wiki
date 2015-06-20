@@ -11,6 +11,26 @@ GET requests have their parameter in the URL. For POST and PUT requests, the req
 Authentication is done via HTTP headers. The "bitcodin-api-key" header authenticates the endpoint, you just have to use your bitcodin API key. You can find your API key in the bitcodin portal at http://portal.bitcodin.com in your account settings as shown in the figure: 
 ![bitcodin settings dialog with API key](https://camo.githubusercontent.com/161e1276ef34c0d770fbabbbb99f4126ab0c1da0/687474703a2f2f7777772e626974636f64696e2e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031352f30362f6170695f6b65792e706e67)
 
+Here you can see an sample request to add an new input file: 
+`Content-Type: application/json`
+`bitcodin-api-version: v1`
+`bitcodin-api-key: yoursuperfancyencryptedapikey`
+Body
+
+`{ `
+    `"type": "url",`
+    `"url": "http://www.example.com/yourfolder/yourmovie.mp4"`
+`}`
 Also secure communication using HTTPs is possible.
 
 For Javascript usage, bitcodin supports cross-origin resource sharing (CORS), so that users can use these headers in conjunction with XMLHttpRequest.
+
+## Response Header
+
+The response format for all requests is a JSON object.
+
+Whether a request succeeded is indicated by the HTTP status code. A 2xx status code indicates success, whereas a 4xx status code indicates failure. When a request fails, the response body is still JSON, but always contains information which you can use for debugging. For example, trying to add an object with an invalid key will return the message:
+
+{
+  "message": "Invalid Application-Id or API-Key"
+}

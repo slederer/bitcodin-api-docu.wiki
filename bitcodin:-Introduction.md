@@ -35,6 +35,9 @@ This information is available using the bitcodin API as well as the web portal:
 
 Encoding profiles help you to simplify your encoding process by organizing your encoding configuration. They consist of the number of audio and video output qualities/renditions as well as their encoding settings (bitrate, resolution, etc.), which will be generated out of an input file. This Encoding profiles can either be generated on-the-fly for specific videos, or used as generic template for multiple Inputs.   
 
+bitcodin users can generate, retrieve, modify and delete Encoding Profiles using either the bitcodin API or the web portal: 
+![bitcodin Encoding Profiles](https://raw.githubusercontent.com/slederer/bitcodin-api-docu/master/profiles.PNG)
+
 ## Jobs
 
 ## Outputs

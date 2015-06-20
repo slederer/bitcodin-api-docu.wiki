@@ -4,13 +4,16 @@ Welcome to the bitcodin cloud-transcoding service!
 
 ## What's bitcodin?
 
-bitcodin is a cloud-based transcoding service which helps you to transcode your video assets very, very fast to adaptive bitrate streaming formats such as MPEG-DASH or HLS. This transcoding process can be done multiple times faster than realtime, with instant playback even during the transcoding and just seconds after you start the transcoding. Due to this performance benefits, bitcodin enables content providers to bring their content online as fast as possible and basically without delay. And you now, time is money and content is king! 
+bitcodin is a cloud-based transcoding service which helps you to transcode your video assets very, very fast to adaptive bitrate streaming formats such as MPEG-DASH or HLS. This transcoding process can be done multiple times faster than real-time, with instant playback even during the transcoding and just seconds after you start the transcoding. bitcodin is also highly scalable, so you can transcode massive amounts of files in a very short period of time, e.g., thousands of video assets in a couple of hours. Due to this performance benefits, bitcodin enables content providers to bring their content online as fast as possible and basically without delay. And you now, time is money and content is king!
+
+## How does it work? 
+
 
 ![bitcodin system overview](https://raw.githubusercontent.com/slederer/bitcodin-api-docu/master/Architecture.png)
 
 # Transcode Video
 
-
+The transcoding workflow within bitcodin consists of an  **Input** video, which describes the location and detail of the input file. This Input is transcoded using an **Job**, which specifies the transcoding settings such as the used **Encoding Profile ** (e.g. number of representations/renditions, bitrate, resolution, etc.) or the streaming format (e.g. HLS or MPEG-DASH). Once the transcoding is finished, users can **Transfer** their transcoded content to **Outputs** such as an FTP server or a cloud storage such as Amazon S3 or Google Compute Storage. 
 
 ## Inputs
 
@@ -21,4 +24,3 @@ bitcodin is a cloud-based transcoding service which helps you to transcode your 
 ## Outputs
 
 ## Transfer Jobs
-

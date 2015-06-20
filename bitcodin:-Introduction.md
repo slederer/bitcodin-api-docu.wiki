@@ -6,14 +6,17 @@ Welcome to the bitcodin cloud-transcoding service!
 
 bitcodin is a cloud-based transcoding service which enables to transcode your video assets extremely fast to adaptive bitrate streaming formats such as MPEG-DASH or HLS for any type of device (Web, mobile, SmartTV, etc.). This transcoding process can be done multiple times faster than real-time - e.g. transcode one hour of video in less than a minute - with instant playback even during the transcoding and just seconds after the start the transcoding. bitcodin is also highly scalable, so one can transcode massive amounts of videos in a short period of time, e.g., transcode thousands of video assets in a couple of hours. 
 
-Due to this performance benefits, bitcodin enables content providers to bring their content online as fast as possible and basically without delay. And you now, time is money and content is king!
+Due to this performance benefits, bitcodin enables content providers to bring their content online as fast as possible and basically without delay. And you know, time is money and content is king!
 
 ## How does it work? 
 
 ![bitcodin system overview](https://raw.githubusercontent.com/slederer/bitcodin-api-docu/master/Architecture.png)
 
-bitcodin can transcode video assets from a variarity of input locations (e.g. HTTP or FTP servers, sloud storages, etc.) into single or multiple output qualities (representations/renditions), which are used for adaptive streaming formats such as MPEG-DASH or HLS. The transcoded video files can be transfered to, e.g., distribution servers, using differnt methods such as download, FTP, or put cloud storages. Inputs, transfers and downloads are not charged, the only thing users have to pay are the transcoded output gigabyte. 
+bitcodin can transcode video assets from a variarity of input locations (e.g. HTTP or FTP servers, sloud storages, etc.) into single or multiple output qualities (representations/renditions), which are used for adaptive streaming formats such as MPEG-DASH or HLS. The transcoded video files can be transfered to, e.g., distribution servers using FTP or cloud storages such as Amazon S3 or Google Compute Storage.
 
+Using bitcodin, the user only pays the amount transcoded video, i.e. the output generated. The size of the input video, transfers and downloads are not charged, the only thing users have to pay are the transcoded output gigabyte. 
+
+bitcodin users have also the choise to store their transcoded videos in the bitcodin storage, and stream them via the bitcodin streaming CDN. 
 
 # Transcode Video
 

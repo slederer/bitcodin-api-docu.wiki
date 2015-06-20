@@ -12,15 +12,19 @@ Authentication is done via HTTP headers. The "bitcodin-api-key" header authentic
 ![bitcodin settings dialog with API key](https://camo.githubusercontent.com/161e1276ef34c0d770fbabbbb99f4126ab0c1da0/687474703a2f2f7777772e626974636f64696e2e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031352f30362f6170695f6b65792e706e67)
 
 Here you can see an sample request to add an new input file: 
-`Content-Type: application/json`
-`bitcodin-api-version: v1`
-`bitcodin-api-key: yoursuperfancyencryptedapikey`
+Header:
+```HTTP
+Content-Type: application/json
+bitcodin-api-version: v1
+bitcodin-api-key: yoursuperfancyencryptedapikey
+```
 Body
-
-`{ `
-    `"type": "url",`
-    `"url": "http://www.example.com/yourfolder/yourmovie.mp4"`
-`}`
+```HTTP
+{ 
+    "type": "url",
+    "url": "http://www.example.com/yourfolder/yourmovie.mp4"
+}
+```
 
 Also secure communication using HTTPs is possible.
 

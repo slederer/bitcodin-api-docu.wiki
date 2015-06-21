@@ -40,6 +40,23 @@ bitcodin users can generate, retrieve, modify and delete Encoding Profiles using
 
 ## Jobs
 
+Transcoding Jobs are the central element of bitcodin, they consist of an Input which is transcoded according to an Encoding Profile into MPEG-DASH and/or HLS output. 
+
+In the web portal, this is done in a step-by-step dialog, which starts in selecting the Input video: 
+![bitcodin Job Wizard Input](https://raw.githubusercontent.com/slederer/bitcodin-api-docu/master/job-input.PNG)
+
+The next step is the selection of an Encoding Profile. Users have of course also the possibility to configure the output qualities/representation and encoding details from scratch. Here you can see the dialog in the web portal: 
+![bitcodin Job Wizard Encoding Details](https://raw.githubusercontent.com/slederer/bitcodin-api-docu/master/job-encoding%20profile.PNG)
+
+After that, the user can select which streaming format should be generated. bitcodin focusses on adaptive bitrate streaming using MPEG-DASH and HLS, which makes it possible to reach all types of devices and platform in best quality streaming experience: 
+![bitcodin Job Wizard Formats](https://raw.githubusercontent.com/slederer/bitcodin-api-docu/master/job-formats.PNG)
+
+Finally, the user gets an overview of all settings and can start the transcoding Job:
+![bitcodin Job Wizard Overview](https://raw.githubusercontent.com/slederer/bitcodin-api-docu/master/job-overview.PNG)
+
+Once the Job is started, the video can be played immediately - even while the transcoding process is still going on - due to the instant playback feature of bitcodin: 
+![bitcodin Job Progress](https://raw.githubusercontent.com/slederer/bitcodin-api-docu/master/job-progress.PNG)
+
 ## Outputs
 
 ## Transfer Jobs

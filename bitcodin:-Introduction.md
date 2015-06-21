@@ -59,4 +59,11 @@ Once the Job is started, the video can be played immediately - even while the tr
 
 ## Outputs
 
+The transcoded Jobs can either be downloaded from the bitcodin storage, or they can be transfered to an Output destination, such as an FTP server, a Cloud-Storage or DropBox:
+
+![bitcodin Output Overview](https://raw.githubusercontent.com/slederer/bitcodin-api-docu/master/output.PNG)
+
 ## Transfer Jobs
+
+Finished Jobs can be transfered to Outputs, even multiple of them in parallel. This is possible using either the bitcodin API or the web portal:
+![bitcodin Transfer](https://github.com/slederer/bitcodin-api-docu/blob/master/transfer.PNG)

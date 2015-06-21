@@ -59,13 +59,15 @@ Once the Job is started, the video can be played immediately - even while the tr
 
 ## Outputs
 
-The transcoded Jobs can either be downloaded from the bitcodin storage, or they can be transfered to an Output destination, such as an FTP server, a Cloud-Storage or DropBox:
+The transcoded videos can either be stored on the bitcodin storage - which is a highly reliable and redundant cloud storage - or transferred to any output location such as a FTP server, a Cloud-Storage or DropBox. Furthermore, finished transcoding jobs can be downloaded as .zip achieve from the bitcodin storage.
+
+Outputs can be created using either the bitcodin API or the web portal:
 
 ![bitcodin Output Overview](https://raw.githubusercontent.com/slederer/bitcodin-api-docu/master/output.PNG)
 
 ## Transfer
 
-Finished Jobs can be transfered to Outputs, even multiple of them in parallel are possible. This gives the user the possibility to move the content from the bitcodin Storage to another location like an FTP server, a cloud storage or DropBox (see Outputs). The transfer process is handled by the bitcodin service, which also provides detailed feedback on the progress of the transfer process as well as notifications once it is finished. 
+The encoded media files of finished jobs can be transferred to outputs, even multiple of them in parallel are possible. This gives the user the possibility to move the transcoded videos from the bitcodin storage to another location like an FTP server, a cloud storage or DropBox (see Outputs). The transfer process is handled by the bitcodin service, which also provides detailed feedback on the progress of the transfer process as well as notifications once it is finished. 
 
 Starting transfers of finished transcoding jobs is possible using either the bitcodin API or the web portal:
 ![bitcodin Transfer](https://github.com/slederer/bitcodin-api-docu/blob/master/transfer.PNG)

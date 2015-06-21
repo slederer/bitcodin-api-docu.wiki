@@ -61,7 +61,7 @@ Once the Job is started, the video can be played immediately - even while the tr
 
 The transcoded videos can either be stored on the bitcodin storage - which is a highly reliable and redundant cloud storage - or transferred to any output location such as a FTP server, a Cloud-Storage or DropBox. Furthermore, finished transcoding jobs can be downloaded as .zip achieve from the bitcodin storage.
 
-Outputs can be created using either the bitcodin API or the web portal:
+Outputs can be created using either the bitcodin API or the web portal. Once an output is created, bitcodin checks if the credentials are valid as well as if it is allowed to write files, and provides detailed feedback if problems occur.  
 
 ![bitcodin Output Overview](https://raw.githubusercontent.com/slederer/bitcodin-api-docu/master/output.PNG)
 

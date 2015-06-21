@@ -26,28 +26,28 @@ The transcoding workflow within bitcodin consists of an  **Input** video, which 
 
 Inputs represent videos of the user, which can be retrieved from an input location such as an FTP server, an HTTP Web server or a cloud storage such as Amazon S3 or Google Compute Storage. 
 
-Once an Input is created in the bitcodin system - either in the Web portal, or using the API - the video file is analyzed to get information on the number and details of audio and video tracks. Furthermore, bitcodin generates a preview picture (thumbnail) of the content, which can be used to check the content or as thumbnails for video players.  
+Once an input is created in the bitcodin system - either in the web portal, or using the bitcodin API - the video file is analyzed to get information on the number and details of audio and video tracks. Furthermore, bitcodin generates a preview picture (thumbnail) of the content, which can be used to check the content or as thumbnails for video players.  
 
 This information is available using the bitcodin API as well as the web portal: 
 ![bitcodin Input Details](https://raw.githubusercontent.com/slederer/bitcodin-api-docu/master/inputs.PNG)
 
 ## Encoding Profiles
 
-Encoding profiles help you to simplify your encoding process by organizing your encoding configuration. They consist of the number of audio and video output qualities/renditions as well as their encoding settings (bitrate, resolution, etc.), which will be generated out of an input file. This Encoding profiles can either be generated on-the-fly for specific videos, or used as generic template for multiple Inputs.   
+Encoding profiles help you to simplify your encoding process by organizing your encoding configuration. They consist of the number of audio and video output qualities/renditions as well as their encoding settings (bitrate, resolution, etc.), which will be generated out of an input file. This encoding profiles can either be generated on-the-fly for specific videos, or used as generic template for multiple Inputs.   
 
-bitcodin users can generate, retrieve, modify and delete Encoding Profiles using either the bitcodin API or the web portal: 
+bitcodin users can generate, retrieve, modify and delete encoding profiles using either the bitcodin API or the web portal: 
 ![bitcodin Encoding Profiles](https://raw.githubusercontent.com/slederer/bitcodin-api-docu/master/profiles.PNG)
 
 ## Jobs
 
-Transcoding Jobs are the central element of bitcodin, they consist of an Input which is transcoded according to an Encoding Profile into MPEG-DASH and/or HLS output. Using the concepts of input and encoding profile, the complexity of video transcoding gets reduced significantly, which helps our users to save time and money. 
+Transcoding-jobs are the central element of bitcodin, they consist of an input which is transcoded according to an encoding profile into MPEG-DASH and/or HLS output. Using the concepts of input and encoding profile, the complexity of video transcoding gets reduced significantly, which helps our users to save time and money. 
 
 The bitcodin API provides a comprehensive set of possibilities around the creation of jobs, which makes it easy to integrate bitcodin into existing media workflows, web portal, apps, asset management systems, etc. 
 
-In the web portal, this is done in a step-by-step dialog, which starts in selecting the Input video: 
+In the web portal, this is done in a step-by-step dialog, which starts in selecting the input video: 
 ![bitcodin Job Wizard Input](https://raw.githubusercontent.com/slederer/bitcodin-api-docu/master/job-input.PNG)
 
-The next step is the selection of an Encoding Profile. Users have of course also the possibility to configure the output qualities/representation and encoding details from scratch. Here you can see the dialog in the web portal: 
+The next step is the selection of an encoding profile. Users have of course also the possibility to configure the output qualities/representation and encoding details from scratch. Here you can see the dialog in the web portal: 
 ![bitcodin Job Wizard Encoding Details](https://raw.githubusercontent.com/slederer/bitcodin-api-docu/master/job-encoding%20profile.PNG)
 
 After that, the user can select which streaming format should be generated. bitcodin focusses on adaptive bitrate streaming using MPEG-DASH and HLS, which makes it possible to reach all types of devices and platform in best quality streaming experience: 
@@ -56,7 +56,7 @@ After that, the user can select which streaming format should be generated. bitc
 Finally, the user gets an overview of all settings and can start the transcoding Job:
 ![bitcodin Job Wizard Overview](https://raw.githubusercontent.com/slederer/bitcodin-api-docu/master/job-overview.PNG)
 
-Once the Job is started, the video can be played immediately - even while the transcoding process is still going on - due to the instant playback feature of bitcodin: 
+Once the job is started, the video can be played immediately - even while the transcoding process is still going on - due to the instant playback feature of bitcodin: 
 ![bitcodin Job Progress](https://raw.githubusercontent.com/slederer/bitcodin-api-docu/master/job-progress.PNG)
 
 ## Outputs

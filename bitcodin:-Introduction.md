@@ -40,7 +40,9 @@ bitcodin users can generate, retrieve, modify and delete Encoding Profiles using
 
 ## Jobs
 
-Transcoding Jobs are the central element of bitcodin, they consist of an Input which is transcoded according to an Encoding Profile into MPEG-DASH and/or HLS output. 
+Transcoding Jobs are the central element of bitcodin, they consist of an Input which is transcoded according to an Encoding Profile into MPEG-DASH and/or HLS output. Using the concepts of input and encoding profile, the complexity of video transcoding gets reduced significantly, which helps our users to save time and money. 
+
+The bitcodin API provides a comprehensive set of possibilities around the creation of jobs, which makes it easy to integrate bitcodin into existing media workflows, web portal, apps, asset management systems, etc. 
 
 In the web portal, this is done in a step-by-step dialog, which starts in selecting the Input video: 
 ![bitcodin Job Wizard Input](https://raw.githubusercontent.com/slederer/bitcodin-api-docu/master/job-input.PNG)
